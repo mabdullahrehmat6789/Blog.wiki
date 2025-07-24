@@ -4,7 +4,7 @@ So, what makes Punjab College Lahore a standout institution for education? Let's
 
  A Legacy of Excellence and Unmatched Scale
 
-Punjab College, part of the larger Punjab Group of Colleges (PGC), boasts a remarkable legacy stretching over 35 years. From its humble beginnings as a commerce college in 1985, it has grown into the largest private educational network in Pakistan, with 417 colleges in 118 cities. This expansive network signifies a deep-rooted commitment to providing quality education across the nation.
+[Punjab College](https://pgc.edu/), part of the larger Punjab Group of Colleges (PGC), boasts a remarkable legacy stretching over 35 years. From its humble beginnings as a commerce college in 1985, it has grown into the largest private educational network in Pakistan, with 417 colleges in 118 cities. This expansive network signifies a deep-rooted commitment to providing quality education across the nation.
 
 This scale isn't just about numbers; it translates into unparalleled resources and opportunities. With a student body reaching hundreds of thousands and an alumni network of over a million, Punjab College fosters a vibrant and diverse academic community.
 
